@@ -13,7 +13,7 @@ onnxruntime-tools
 datasets==2.12.0
 dill==0.3.6
 faiss-cpu>=1.7.3
-filelock==3.16.1
+filelock==4.3.0
 frozenlist==1.5.0
 fsspec==2023.9.2
 huggingface-hub==0.26.1
